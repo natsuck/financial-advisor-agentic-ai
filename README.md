@@ -67,11 +67,3 @@ python src\main.py
 - Change number of retrieved vector documents by adjusting `k` in the search calls.
 - Swap embedding or LLM models by editing the model names in `src/vector.py` and `src/main.py`.
 
-## Next steps (optional)
-- Add a `requirements.txt` and pin versions for reproducibility.
-- Add unit tests for `VectorStore` methods.
-- Add a simple web UI (Flask/FastAPI + JavaScript) for a nicer chat interface.
-
----
-
-If you want, I can also create a `requirements.txt` with pinned versions, or add a simple `run.ps1` script to automate venv creation and running the app.
